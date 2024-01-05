@@ -6,12 +6,12 @@ This page delineates the structured rules governing the operation and decision-m
 
 The UML Actors Table provides a clear definition and categorization of various roles and entities involved in the PT-Pump-Up ecosystem. It outlines the distinct actors, their responsibilities, and interactions within the project.
 
-| Identifier | Description                                      | Example                                                         |
-|------------|--------------------------------------------------|-----------------------------------------------------------------|
-| User       | Unauthenticated user interacting with PT-Pump-Up's website and client package to access resources | johndoe |
-| Moderator  | Authenticated university moderator invited by admins. Facilitates sharing resources from institutions. Can publish owned or shared resources without claiming ownership | Teacher at University of São Paulo, invited by admins |
-| Admin      | Invites moderators, conducts all platform operations | Fixed Administrators: Rúben Almeida, Sérgio Nunes, Ricardo Campos, Alípio Jorge |
-
+| Identifier      | Description                                                        | Example                                                          |
+|-----------------|--------------------------------------------------------------------|------------------------------------------------------------------|
+| User            | Unauthenticated user interacting with PT-Pump-Up's website and client package to access resources | johndoe |
+| Moderator       | Authenticated university moderator invited by admins. Facilitates sharing resources from institutions. Can publish owned or shared resources without claiming ownership | Teacher at University of São Paulo, invited by admins |
+| Resource Owner  | Moderator who matches resource authorship. Gains additional privileges to veto proposed modifications to that resource | Teacher at University of São Paulo is the owner of Dataset XYZ |
+| Admin           | Invites moderators and conducts all platform operations | Fixed Administrators: Rúben Almeida, Sérgio Nunes, Ricardo Campos, Alípio Jorge |
 
 ### Use Case Diagram
 
