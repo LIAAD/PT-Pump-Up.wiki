@@ -6,6 +6,13 @@ This page delineates the structured rules governing the operation and decision-m
 
 The UML Actors Table provides a clear definition and categorization of various roles and entities involved in the PT-Pump-Up ecosystem. It outlines the distinct actors, their responsibilities, and interactions within the project.
 
+| Identifier | Description                                      | Example                                                         |
+|------------|--------------------------------------------------|-----------------------------------------------------------------|
+| User       | Unauthenticated user interacting with PT-Pump-Up's website and client package to access resources | johndoe |
+| Moderator  | Authenticated university moderator invited by admins. Facilitates sharing resources from institutions. Can publish owned or shared resources without claiming ownership | Teacher at University of São Paulo, invited by admins |
+| Admin      | Invites moderators, conducts all platform operations | Fixed Administrators: Rúben Almeida, Sérgio Nunes, Ricardo Campos, Alípio Jorge |
+
+
 ### Use Case Diagram
 
 The UML Use Case Diagram illustrates the functionalities and interactions between different actors or entities within PT-Pump-Up. It visualizes the various use cases, scenarios, and relationships to offer a comprehensive overview of the project's operational workflow and system behavior.
